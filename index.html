@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-912D4ZR2HV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-912D4ZR2HV');
+</script>
+
+<!-- Robust Anti-Reload (Blocking Live Server) -->
+<script>
+(function() {
+    const block = (m) => console.log("Blocking reload attempt: " + m);
+    try {
+        // Simple override
+        window.location.reload = function() { block("location.reload"); };
+        window.history.go = function() { block("history.go"); };
+        window.location.replace = function() { block("location.replace"); };
+        
+        // Prevent meta refresh
+        const preventRefresh = () => {
+            const refresh = document.querySelector('meta[http-equiv="refresh"]');
+            if (refresh) {
+                console.log("Blocking meta refresh");
+                refresh.remove();
+            }
+        };
+        setInterval(preventRefresh, 1000);
+
+        // Block beforeunload popup if it exists
+        window.addEventListener('beforeunload', (event) => {
+            event.stopImmediatePropagation();
+        }, true);
+
+    } catch(e) { console.error("Reload fix error:", e); }
+})();
+</script>
+
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<title>Btd4 - Play Online for Free</title>
+    <meta name="description" content="Play Btd4 online for free. Unblocked and available on all devices. Experience the best Btd4 gameplay now!"> 
+    <meta name="author" content="HSINI">
+<meta id="viewport" name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" type="text/css" href="https://swagapi.shockwave.com/dist/swag-api.css">
+<script type="text/javascript" src="https://swagapi.shockwave.com/dist/swag-api.js"></script>
+<script type="text/javascript" src="./lib/clipboard.min.js"></script>
+<script type="text/javascript" src="./lib/howler.min.js"></script>
+<script type="text/javascript" src="./game.js"></script>
+<script>
+		//window.addEventListener ("touchmove", function (event) { event.preventDefault (); }, false);
+		if (typeof window.devicePixelRatio != 'undefined' && window.devicePixelRatio > 2) {
+			var meta = document.getElementById ("viewport");
+			meta.setAttribute ('content', 'width=device-width, initial-scale=' + (2 / window.devicePixelRatio) + ', user-scalable=no');
+		}
+		
+		function visibilityChange() {
+			var hidden = 'hidden'
+
+			// Standards:
+			if (hidden in document)
+				document.addEventListener('visibilitychange', onchange)
+			else if ((hidden = 'mozHidden') in document)
+				document.addEventListener('mozvisibilitychange', onchange)
+			else if ((hidden = 'webkitHidden') in document)
+				document.addEventListener('webkitvisibilitychange', onchange)
+			else if ((hidden = 'msHidden') in document)
+				document.addEventListener('msvisibilitychange', onchange)
+			// IE 9 and lower:
+			else if ('onfocusin' in document)
+				document.onfocusin = document.onfocusout = onchange
+			// All others:
+			else
+				window.onpageshow = window.onpagehide = window.onfocus = window.onblur = onchange
+
+			function onchange(evt) {
+				let v = false,
+					h = true,
+					evtMap = {
+						focus: v,
+						focusin: v,
+						pageshow: v,
+						blur: h,
+						focusout: h,
+						pagehide: h
+					}
+
+				evt = evt || window.event
+
+				let windowHidden = false
+				if (evt.type in evtMap) {
+					windowHidden = evtMap[evt.type]
+				} else {
+					windowHidden = this[hidden]
+				}
+
+				var howl = Howler;
+
+				if (howl) {
+					if (windowHidden) {
+						howl.mute(true)
+					} else {
+						howl.mute(false)
+					}
+				}
+			}
+
+			// set the initial state (but only if browser supports the Page Visibility API)
+			if (document[hidden] !== undefined)
+				onchange({
+					type: document[hidden] ? 'blur' : 'focus'
+				})
+			}
+
+		visibilityChange();
+	</script>
+<style>
+		html,body { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+		#openfl-content {}
+
+		canvas {
+			max-width:100%;
+			display:block;
+			margin:auto;
+		}
+
+		
+		@font-face {
+			font-family: 'Trebuchet MS';
+			src: url('assets/fonts/743_Trebuchet MS.woff2') format('woff2');
+			src: url('assets/fonts/743_Trebuchet MS.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'Arial';
+			src: url('assets/fonts/1865_Arial.woff2') format('woff2');
+			src: url('assets/fonts/1865_Arial.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'Arial Black';
+			src: url('assets/fonts/526_Arial Black.woff2') format('woff2');
+			src: url('assets/fonts/526_Arial Black.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'Yikes!';
+			src: url('assets/fonts/849_Yikes!.woff2') format('woff2');
+			src: url('assets/fonts/849_Yikes!.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'Cartoonist';
+			src: url('assets/fonts/1404_Cartoonist.woff2') format('woff2');
+			src: url('assets/fonts/1404_Cartoonist.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'Tahoma';
+			src: url('assets/fonts/2103_Tahoma.woff2') format('woff2');
+			src: url('assets/fonts/2103_Tahoma.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'Yikes!';
+			src: url('assets/fonts/164_Yikes!.woff2') format('woff2');
+			src: url('assets/fonts/164_Yikes!.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'Visitor TT2 BRK';
+			src: url('assets/fonts/1546_Visitor TT2 BRK.woff2') format('woff2');
+			src: url('assets/fonts/1546_Visitor TT2 BRK.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'Trebuchet MS';
+			src: url('assets/fonts/1582_Trebuchet MS.woff2') format('woff2');
+			src: url('assets/fonts/1582_Trebuchet MS.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'Verdana';
+			src: url('assets/fonts/831_Verdana.woff2') format('woff2');
+			src: url('assets/fonts/831_Verdana.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'McBoing Boing';
+			src: url('assets/fonts/899_McBoing Boing.woff2') format('woff2');
+			src: url('assets/fonts/899_McBoing Boing.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'Cartoonist';
+			src: url('assets/fonts/1455_Cartoonist.woff2') format('woff2');
+			src: url('assets/fonts/1455_Cartoonist.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		@font-face {
+			font-family: 'Tahoma';
+			src: url('assets/fonts/717_Tahoma.woff2') format('woff2');
+			src: url('assets/fonts/717_Tahoma.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+	</style>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag("js", new Date());gtag("config", "UA-143781837-1");</script>
+    <meta property="og:title" content="Btd4 - Play Online for Free">
+    <meta property="og:description" content="Play Btd4 online for free. Unblocked and available on all devices. Experience the best Btd4 gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/btd4/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Btd4",
+  "description": "Play Btd4 online for free. Unblocked and available on all devices. Experience the best Btd4 gameplay now!",
+  "url": "https://unlockedgames.io/btd4/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Btd4 - Play Online for Free">
+    <meta property="og:description" content="Play Btd4 online for free. Unblocked and available on all devices. Experience the best Btd4 gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/btd4/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Btd4",
+  "description": "Play Btd4 online for free. Unblocked and available on all devices. Experience the best Btd4 gameplay now!",
+  "url": "https://unlockedgames.io/btd4/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Btd4 - Play Online for Free">
+    <meta property="og:description" content="Play Btd4 online for free. Unblocked and available on all devices. Experience the best Btd4 gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/btd4/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Btd4",
+  "description": "Play Btd4 online for free. Unblocked and available on all devices. Experience the best Btd4 gameplay now!",
+  "url": "https://unlockedgames.io/btd4/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Btd4 - Play Online for Free">
+    <meta property="og:description" content="Play Btd4 online for free. Unblocked and available on all devices. Experience the best Btd4 gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/btd4/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Btd4",
+  "description": "Play Btd4 online for free. Unblocked and available on all devices. Experience the best Btd4 gameplay now!",
+  "url": "https://unlockedgames.io/btd4/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  }
+}</script>
+
+    <meta property="og:title" content="Btd4 - Play Online for Free">
+    <meta property="og:description" content="Play Btd4 online for free. Unblocked and available on all devices. Experience the best Btd4 gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/btd4/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Btd4",
+  "description": "Play Btd4 online for free. Unblocked and available on all devices. Experience the best Btd4 gameplay now!",
+  "url": "https://unlockedgames.io/btd4/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "hsinidev"
+  }
+}</script>
+</head><script>try{var agRegex=RegExp("addictinggames.com");window.SWAGTHEME=!document.referrer||agRegex.test(document.referrer)?"addictinggames":"shockwave"}catch(e){}</script><style>body { -webkit-touch-callout:none; -webkit-tap-highlight-color:rgba(0,0,0,0); } body * { -webkit-touch-callout:none; -webkit-tap-highlight-color:rgba(0,0,0,0); } </style><script>window.addEventListener('keydown', function(e) { if([32, 37, 38, 39, 40].indexOf(e.keyCode) > -1 && e.target == document.body) { e.preventDefault(); } }, false);</script><script src="https://cdnjs.cloudflare.com/ajax/libs/inobounce/0.2.0/inobounce.min.js" integrity="sha512-6lLl4/TF28QKaWUwQzDbb0aQRsVWQ8O5hp7gtCzm/EYZTR04AGsxoL1LzjHFTd7s6IAgzRTGsNe+TU+EoHtBYg==" crossorigin="anonymous"></script>
+<body>
+<div id="root">
+<div id="openfl-content"></div>
+</div>
+<script type="text/javascript">
+		lime.embed ("openfl-content", 640, 640, "FFFFFF");
+	</script>
+
+<!-- SEO CONTENT (Hidden) -->
+<div class="seo-generated-content" style="display:none; visibility:hidden;">
+# BTD4 Comprehensive Guide
+## Game Overview
+
+<h2>Beyond The Deep End: A Step-by-Step Guide to BTD4</h2>
+
+BTD4, short for Bot Destroyer, is a browser-based tower defense game where players compete against each other in real-time. Players take on the role of a bot destroyer who must destroy enemy robots while protecting their own towers and base.
+
+## How to Play
+
+### Controls
+
+To play BTD4, you will need to use the following controls:
+• Click and drag your mouse to place tiles for your tower
+• Use the right-click menu to place items (such as bombs or turrets) on the map
+• Attack enemy robots using your towers and items
+• Upgrade your towers to increase their damage output
+
+### Objective
+
+The objective of the game is to destroy all of the enemy robots before they reach your base. The player with the most destroyed robots at the end of the match wins.
+
+## Tips and Tricks for Success
+
+<h3>Early Game Strategies</h3>
+• Start by placing your towers in a strategic location to block incoming enemy attacks
+• Use your early-game items (such as bombs or turrets) to destroy enemy robots and protect your base
+• Upgrade your towers regularly to increase their damage output
+
+<h3>Mid-Game Strategies</h3>
+• Focus on destroying the most enemy robots first, prioritizing high-priority targets like flying robots
+• Use your mid-game items (such as laser turrets or anti-aircraft guns) to deal damage to enemy robots that are trying to escape
+• Defend your towers and base with your late-game items (such as drones or missiles)
+
+## Why You Should Play It
+
+<h3>Get Ready for Action</h3>
+
+BTD4 is a fast-paced, action-packed game that requires quick reflexes and strategic thinking. Whether you're a seasoned gamer or just looking for a new challenge, BTD4 has something to offer.
+
+<h3>Better Your Game with Practice</h3>
+• Improve your tower placement and item usage skills through practice
+• Experiment with different strategies and tactics to find what works best for you
+• Join online communities to learn from other players and share tips and tricks
+
+## Conclusion
+
+<h2>Conclusion</h2>
+
+BTD4 is a fun and challenging browser game that requires skill, strategy, and patience. With its simple controls and intuitive gameplay, it's easy to pick up but difficult to master. Whether you're looking for a new challenge or just want to have some fun, BTD4 is an excellent choice.
+</div>
+<script>
+    // Silently block specific Live Server reload triggers if possible
+    
+</script>
+</body>
+</html>
